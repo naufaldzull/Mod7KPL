@@ -1,0 +1,14 @@
+C:\Users\naufa\Documents\SMT6\LatihanKpl\testMod7\bin\Debug\net8.0\testMod7.exe
+C:\Users\naufa\Documents\SMT6\LatihanKpl\testMod7\bin\Debug\net8.0\testMod7.deps.json
+C:\Users\naufa\Documents\SMT6\LatihanKpl\testMod7\bin\Debug\net8.0\testMod7.runtimeconfig.json
+C:\Users\naufa\Documents\SMT6\LatihanKpl\testMod7\bin\Debug\net8.0\testMod7.dll
+C:\Users\naufa\Documents\SMT6\LatihanKpl\testMod7\bin\Debug\net8.0\testMod7.pdb
+C:\Users\naufa\Documents\SMT6\LatihanKpl\testMod7\obj\Debug\net8.0\testMod7.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\naufa\Documents\SMT6\LatihanKpl\testMod7\obj\Debug\net8.0\testMod7.AssemblyInfoInputs.cache
+C:\Users\naufa\Documents\SMT6\LatihanKpl\testMod7\obj\Debug\net8.0\testMod7.AssemblyInfo.cs
+C:\Users\naufa\Documents\SMT6\LatihanKpl\testMod7\obj\Debug\net8.0\testMod7.csproj.CoreCompileInputs.cache
+C:\Users\naufa\Documents\SMT6\LatihanKpl\testMod7\obj\Debug\net8.0\testMod7.dll
+C:\Users\naufa\Documents\SMT6\LatihanKpl\testMod7\obj\Debug\net8.0\refint\testMod7.dll
+C:\Users\naufa\Documents\SMT6\LatihanKpl\testMod7\obj\Debug\net8.0\testMod7.pdb
+C:\Users\naufa\Documents\SMT6\LatihanKpl\testMod7\obj\Debug\net8.0\testMod7.genruntimeconfig.cache
+C:\Users\naufa\Documents\SMT6\LatihanKpl\testMod7\obj\Debug\net8.0\ref\testMod7.dll
